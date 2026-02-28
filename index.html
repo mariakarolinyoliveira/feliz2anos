@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nossa História 💕</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #1f1c2c, #928dab);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+/* ESTRELAS */
+.star{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    animation: twinkle 2s infinite alternate;
+}
+@keyframes twinkle{
+    from{opacity:0.3;}
+    to{opacity:1;}
+}
+
+h1{
+    margin-top:50px;
+    font-size:42px;
+}
+
+.sub{
+    opacity:0.8;
+    margin-bottom:30px;
+}
+
+/* IMAGEM */
+.foto{
+    width:500px;
+    max-width:90%;
+    height:auto;
+    display:block;
+    margin:30px auto;
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(255,255,255,0.4);
+}
+
+/* CONTADOR */
+.contador{
+    margin-top:30px;
+    font-size:24px;
+    background:rgba(255,255,255,0.1);
+    display:inline-block;
+    padding:15px 30px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+}
+
+/* SEÇÕES */
+.section{
+    margin:70px 20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:30px;
+    border-radius:20px;
+    max-width:700px;
+    margin:auto;
+}
+
+.card p{
+    line-height:1.7;
+    margin-bottom:15px;
+    font-size:17px;
+}
+
+/* GALERIA */
+.galeria{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.mini{
+    width:150px;
+    margin:10px;
+    border-radius:15px;
+    transition:0.4s;
+    cursor:pointer;
+}
+
+.mini:hover{
+    transform:scale(1.2);
+    box-shadow:0 0 25px rgba(255, 150, 200, 0.9);
+}
+
+/* BOTÃO PADRÃO */
+button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:30px;
+    font-size:15px;
+    cursor:pointer;
+    background:#ff4f81;
+    color:white;
+    transition:0.3s;
+}
+button:hover{
+    background:white;
+    color:#ff4f81;
+}
+
+/* CORAÇÃO */
+.heart{
+    font-size:70px;
+    animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+
+/* BOTÃO MÚSICA */
+.botao-musica{
+    margin-top:25px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    background:linear-gradient(45deg,#ff4f81,#ff85a2,#ffc2d1);
+    color:white;
+    box-shadow:0 0 20px rgba(255, 100, 150, 0.6);
+    transition:0.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.botao-musica::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,0.6),transparent);
+    transition:0.6s;
+}
+
+.botao-musica:hover::before{
+    left:100%;
+}
+
+.botao-musica:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 35px rgba(255, 150, 200, 0.9);
+}
+
+/* FOGOS */
+.firework {
+    position: fixed;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    animation: explode 1s ease-out forwards;
+}
+
+@keyframes explode {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(15); opacity: 0; }
+
+}
+
+/* CAIXA SURPRESA */
+.caixa-surpresa{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.8);
+    display:none;
+    justify-content:center;
+    align-items:center;
+}
+
+.conteudo-surpresa{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    padding:40px;
+    border-radius:20px;
+    max-width:500px;
+    text-align:center;
+    animation:aparecer 0.5s ease;
+}
+
+@keyframes aparecer{
+    from{transform:scale(0.7); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌸 Nossa História 🌸</h1>
+<p class="sub">Capítulo especial rumo aos 2 anos 💕</p>
+
+<img src="foto.png" class="foto">
+
+<div class="contador" id="contador"></div>
+
+<div class="heart">💖</div>
+
+<button class="botao-musica" 
+onclick="window.open('https://www.youtube.com/watch?v=UfUFCzI5JBQ&list=RDUfUFCzI5JBQ&start_radio=1','_blank')">
+    🎶 A trilha da nossa história 💕
+</button>
+
+<!-- CAPÍTULO 1 -->
+<div class="section">
+    <div class="card">
+        <h2>📖 Capítulo 1 – Como Tudo Começou</h2>
+        <p> Há dois anos, eu estava fazendo a melhor escolha da minha vida, dizendo “sim” para um amor que me completa, me apoia e me faz feliz todos os dias. </p>
+        <p> Nunca imaginei que poderia viver o que sempre sonhei. As palavras que eu lia nos meus melhores livros de romance se tornaram realidade quando te conheci. </p> 
+        <p> Você me mostrou o que é o verdadeiro amor: o amor que é paciente, bondoso, que não se vangloria, não se orgulha, que tudo sofre, tudo crê, tudo espera e tudo suporta. </p>
+        <p> Eu te amo mais do que palavras podem expressar e sou grata por cada momento ao seu lado. </p> 
+        <p> Que venham muitos capítulos incríveis pela frente. Que a nossa história seja finita durante toda a infinidade da vida. Que sejamos imperfeitos até nos tornarmos o mais próximo que possa existir da perfeição e, se isso for possível, iremos descobrir juntos. 
+
+        </p>
+     </div> 
+    </div>
+    </div>
+</div>
+
+<!-- MOMENTO ESPECIAL -->
+<div class="section">
+    <div class="card">
+        <h2>💞 Uma pergunta importante...</h2>
+
+        <p>Se eu pudesse voltar no tempo, eu escolheria você de novo?</p>
+
+        <button class="botao-musica" onclick="abrirEscolha()">
+            💖 Descobrir a resposta
+        </button>
+    </div>
+</div>
+
+<!-- CAIXA SURPRESA -->
+<div id="caixaEscolha" class="caixa-surpresa">
+    <div class="conteudo-surpresa">
+        <h2> Sim. Mil vezes sim.</h2>
+        <p>
+        Eu escolheria você em todos os universos possíveis.
+        Em todas as versões da minha vida.
+        Porque o meu lugar sempre foi e sempre será ao seu lado. 💕
+        </p>
+        <button onclick="fecharEscolha()">Fechar</button>
+    </div>
+</div>
+
+<!-- GALERIA -->
+<div class="section">
+    <div class="card">
+        <h2>📸 Nossos Momentos</h2>
+        <div class="galeria">
+            <img src="foto1.jpg" class="mini">
+            <img src="foto2.jpg" class="mini">
+            <img src="foto3.jpg" class="mini">
+        </div>
+    </div>
+</div>
+
+<script>
+// ESTRELAS
+for(let i=0;i<120;i++){
+    let star=document.createElement("div");
+    star.className="star";
+    star.style.left=Math.random()*100+"vw";
+    star.style.top=Math.random()*100+"vh";
+    star.style.animationDelay=Math.random()*2+"s";
+    document.body.appendChild(star);
+}
+
+// CONTADOR
+const aniversario = new Date(2026, 2, 6, 0, 0, 0);
+let fogosAtivados = false;
+
+function atualizar(){
+    const agora = new Date();
+    const diff = aniversario - agora;
+
+    if(diff > 0){
+        const dias = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const horas = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutos = Math.floor((diff / (1000 * 60)) % 60);
+        const segundos = Math.floor((diff / 1000) % 60);
+
+        document.getElementById("contador").innerHTML =
+        `⏳ Faltam ${dias} dias, ${horas}h ${minutos}m ${segundos}s 💕`;
+    } else {
+        document.getElementById("contador").innerHTML =
+        "🎉 FELIZES 2 ANOS MEU AMOR 🎉💖";
+    }
+}
+
+setInterval(atualizar,1000);
+atualizar();
+
+function abrirEscolha(){
+    document.getElementById("caixaEscolha").style.display="flex";
+}
+
+function fecharEscolha(){
+    document.getElementById("caixaEscolha").style.display="none";
+}
+</script>
+
+</body>
+</html>
